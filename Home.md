@@ -16,6 +16,14 @@ Este repositorio tiene como objetivo documentar todas las vistas, servicios, rut
 - Se trabaja con `npm start` en entorno local.
 - Se comunica con el backend local o remoto dependiendo de la configuración de las variables de entorno.
 
+
+## Testing Frontend 🧪
+
+Se realizaron pruebas funcionales con **Selenium** para validar flujos críticos como login, búsqueda y flujo de compra.  
+### 🔗 Ver los test [aquí](https://github.com/ISPC-TSDW/libroteka-documentacion/wiki/Testing)
+
+---
+
 ## Desarrolladores <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 
 <table align="center" style="border-collapse: collapse; width: 100%; max-width: 1200px;">
